@@ -5,17 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#080614">
     <link rel="icon" href="data:,">
-    <title>星河冬夜 · 致闪闪发光的你</title>
+    <title>冬夜圆舞曲 · 致闪闪发光的你</title>
     <style>
       html, body, canvas { width: 100%; height: 100%; margin: 0; display: block; overflow: hidden; background: #080614; }
+      #night { outline: none }
+      #prelude { position: fixed; inset: 0; display: grid; place-items: center; z-index: 8; pointer-events: none; background: radial-gradient(circle, #27132e, #080614 66%); color: #ffdeae; }
+      #prelude span { font: 36px Georgia, serif; animation: shimmer 1.6s ease-in-out infinite; text-shadow: 0 0 26px #ffbe82 }
+      @keyframes shimmer { 50% { opacity: .4; transform: scale(.78) } }
+      @media (prefers-reduced-motion: reduce) { #prelude span { animation: none } }
     </style>
-    <script type="module" crossorigin src="./index-CVSeGL5J.js"></script>
-    <link rel="modulepreload" crossorigin href="./three-core-CTsbGQS7.js">
-    <link rel="modulepreload" crossorigin href="./three-webgl-mh6bY5aI.js">
-    <link rel="modulepreload" crossorigin href="./three-addons-BB0ZCgEV.js">
-    <link rel="stylesheet" crossorigin href="./index-CznL0DuX.css">
+    <script type="module" crossorigin src="./index-DPUxFEdA.js"></script>
+    <link rel="modulepreload" crossorigin href="./three-core-4C2cE9wO.js">
+    <link rel="modulepreload" crossorigin href="./three-webgl-CNw7uwCN.js">
+    <link rel="modulepreload" crossorigin href="./three-addons-BqoHVgw5.js">
+    <link rel="stylesheet" crossorigin href="./index-DQ6gLN-V.css">
   </head>
   <body>
-    <canvas id="night" aria-label="星河冬夜，冰湖上的银霜圣诞树。拖动环视，滚轮或双指缩放。"></canvas>
+    <div id="prelude" role="status" aria-label="正在准备冬夜圆舞曲"><span>✦</span></div>
+    <canvas id="night" tabindex="0" aria-label="冬夜圆舞曲。轻触或按空格开始，划动绘出星轨，轻点放烟花。演出结束后拖动环视，滚轮或双指缩放。"></canvas>
   </body>
 </html>
